@@ -1,7 +1,5 @@
 # Lab 2 — Recommendation to the platform
 
-Name, surname: Aidana Kadyrbay
-
 Dataset: books_gutenberg_4000.csv
 Works after cleaning: 4000
 Removed empty / duplicate: 3786
